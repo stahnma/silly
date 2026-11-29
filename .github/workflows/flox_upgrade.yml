@@ -1,0 +1,21 @@
+name: Flox Upgrade
+
+# Dependabot doesn't understand .flox/env/manifest.toml, so upgrade the Flox
+# environment on a schedule and open a PR when the lockfile changes.
+# Requires a FLOXHUB_TOKEN repository secret.
+on:
+  schedule:
+    - cron: "0 14 * * 1" # Mondays 14:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  upgrade:
+    uses: stahnma/flox-upgrade-workflow/.github/workflows/flox-upgrade.yml@v1
+    with:
+      # PRs opened with GITHUB_TOKEN don't trigger CI, so run what CI runs.
+      test-command: make lint test
+    secrets: inherit
