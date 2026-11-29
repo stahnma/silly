@@ -27,3 +27,12 @@ updates:
       actions:
         patterns:
           - "*"
+
+  # Base image in the Dockerfile (node:24-slim).
+  - package-ecosystem: docker
+    directory: /
+    schedule:
+      interval: weekly
+    commit-message:
+      prefix: chore
+      include: scope
