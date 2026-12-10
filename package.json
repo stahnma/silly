@@ -15,16 +15,16 @@
     "lifecycle": "node scripts/set-lifecycle.js"
   },
   "dependencies": {
-    "@aws-sdk/client-s3": "^3.1178.0",
+    "@aws-sdk/client-s3": "^3.1186.0",
     "@napi-rs/canvas": "^1.2.1",
-    "image-size": "^2.2.0",
+    "image-size": "^2.3.0",
     "onnxruntime-node": "^1.31.1",
-    "undici": "^8.13.1"
+    "undici": "^8.14.1"
   },
   "devDependencies": {
     "aws-sdk-client-mock": "^4.1.0",
-    "eslint": "^10.15.0",
-    "globals": "^17.14.0",
-    "prettier": "^3.10.1"
+    "eslint": "^10.16.0",
+    "globals": "^17.15.0",
+    "prettier": "^3.10.2"
   }
 }
