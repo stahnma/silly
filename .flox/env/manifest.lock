@@ -34,27 +34,27 @@
     {
       "attr_path": "flyctl",
       "broken": false,
-      "derivation": "/nix/store/7j28jlw44lv9jmk4q8p4116jnivn5v26-flyctl-0.5.5.drv",
+      "derivation": "/nix/store/gaklzf25mqad9n7sh6s37zp1jc0vr9dm-flyctl-0.5.19.drv",
       "description": "Command line tools for fly.io services",
       "install_id": "flyctl",
       "license": "Apache-2.0",
-      "locked_url": "https://github.com/flox/nixpkgs?rev=e713fda5ec9fad59317d86214b1ee646a11896ea",
-      "name": "flyctl-0.5.5",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=a349d4b3ce421fa2a68b233bf13609665ebf0884",
+      "name": "flyctl-0.5.19",
       "pname": "flyctl",
-      "rev": "e713fda5ec9fad59317d86214b1ee646a11896ea",
-      "rev_count": 1132319,
-      "rev_date": "2026-11-29T00:24:59Z",
-      "scrape_date": "2026-11-30T05:52:02.209061Z",
+      "rev": "a349d4b3ce421fa2a68b233bf13609665ebf0884",
+      "rev_count": 1139489,
+      "rev_date": "2026-12-09T18:26:48Z",
+      "scrape_date": "2026-12-12T05:50:39.286643Z",
       "stabilities": [
         "unstable"
       ],
       "unfree": false,
-      "version": "0.5.5",
+      "version": "0.5.19",
       "outputs_to_install": [
         "out"
       ],
       "outputs": {
-        "out": "/nix/store/j2jb7wzxi7v8arp1k84idhnvyi6yxsfl-flyctl-0.5.5"
+        "out": "/nix/store/10jx6za61ch664zi13nyhyshsv2q7d3z-flyctl-0.5.19"
       },
       "system": "aarch64-darwin",
       "group": "toplevel",
@@ -63,27 +63,27 @@
     {
       "attr_path": "flyctl",
       "broken": false,
-      "derivation": "/nix/store/2mdazrb1zky7k5b2dmaxc80dglmd4yrf-flyctl-0.5.5.drv",
+      "derivation": "/nix/store/5bcyv05v93isb4k0cjaarnkfdxyhgdhj-flyctl-0.5.19.drv",
       "description": "Command line tools for fly.io services",
       "install_id": "flyctl",
       "license": "Apache-2.0",
-      "locked_url": "https://github.com/flox/nixpkgs?rev=e713fda5ec9fad59317d86214b1ee646a11896ea",
-      "name": "flyctl-0.5.5",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=a349d4b3ce421fa2a68b233bf13609665ebf0884",
+      "name": "flyctl-0.5.19",
       "pname": "flyctl",
-      "rev": "e713fda5ec9fad59317d86214b1ee646a11896ea",
-      "rev_count": 1132319,
-      "rev_date": "2026-11-29T00:24:59Z",
-      "scrape_date": "2026-11-30T06:21:12.221923Z",
+      "rev": "a349d4b3ce421fa2a68b233bf13609665ebf0884",
+      "rev_count": 1139489,
+      "rev_date": "2026-12-09T18:26:48Z",
+      "scrape_date": "2026-12-12T06:18:08.675679Z",
       "stabilities": [
         "unstable"
       ],
       "unfree": false,
-      "version": "0.5.5",
+      "version": "0.5.19",
       "outputs_to_install": [
         "out"
       ],
       "outputs": {
-        "out": "/nix/store/q9lfrbnlkqqi48i6bvapz1smrkniy6nl-flyctl-0.5.5"
+        "out": "/nix/store/npw5fkdqswg0qj5pss5gjnajx19h7dk2-flyctl-0.5.19"
       },
       "system": "aarch64-linux",
       "group": "toplevel",
@@ -92,27 +92,27 @@
     {
       "attr_path": "flyctl",
       "broken": false,
-      "derivation": "/nix/store/4d6pwazd21s1r65s6nhmzcfj8lxmfb15-flyctl-0.5.5.drv",
+      "derivation": "/nix/store/dkkrb9a3p5i9mcnnv8hdqf24q470smgr-flyctl-0.5.19.drv",
       "description": "Command line tools for fly.io services",
       "install_id": "flyctl",
       "license": "Apache-2.0",
-      "locked_url": "https://github.com/flox/nixpkgs?rev=e713fda5ec9fad59317d86214b1ee646a11896ea",
-      "name": "flyctl-0.5.5",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=a349d4b3ce421fa2a68b233bf13609665ebf0884",
+      "name": "flyctl-0.5.19",
       "pname": "flyctl",
-      "rev": "e713fda5ec9fad59317d86214b1ee646a11896ea",
-      "rev_count": 1132319,
-      "rev_date": "2026-11-29T00:24:59Z",
-      "scrape_date": "2026-11-30T06:54:37.670220Z",
+      "rev": "a349d4b3ce421fa2a68b233bf13609665ebf0884",
+      "rev_count": 1139489,
+      "rev_date": "2026-12-09T18:26:48Z",
+      "scrape_date": "2026-12-12T06:48:24.045425Z",
       "stabilities": [
         "unstable"
       ],
       "unfree": false,
-      "version": "0.5.5",
+      "version": "0.5.19",
       "outputs_to_install": [
         "out"
       ],
       "outputs": {
-        "out": "/nix/store/aafr89pzidsn87rgkyh8cvl4livwyd81-flyctl-0.5.5"
+        "out": "/nix/store/5mrzxlrchn1g4ja5lh6qj9yzlqaglc2s-flyctl-0.5.19"
       },
       "system": "x86_64-linux",
       "group": "toplevel",
@@ -125,13 +125,13 @@
       "description": "Tool to control the generation of non-source files from sources",
       "install_id": "gnumake",
       "license": "GPL-3.0-or-later",
-      "locked_url": "https://github.com/flox/nixpkgs?rev=e713fda5ec9fad59317d86214b1ee646a11896ea",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=a349d4b3ce421fa2a68b233bf13609665ebf0884",
       "name": "gnumake-4.4.1",
       "pname": "gnumake",
-      "rev": "e713fda5ec9fad59317d86214b1ee646a11896ea",
-      "rev_count": 1132319,
-      "rev_date": "2026-11-29T00:24:59Z",
-      "scrape_date": "2026-11-30T05:52:02.218055Z",
+      "rev": "a349d4b3ce421fa2a68b233bf13609665ebf0884",
+      "rev_count": 1139489,
+      "rev_date": "2026-12-09T18:26:48Z",
+      "scrape_date": "2026-12-12T05:50:39.291470Z",
       "stabilities": [
         "unstable"
       ],
@@ -158,13 +158,13 @@
       "description": "Tool to control the generation of non-source files from sources",
       "install_id": "gnumake",
       "license": "GPL-3.0-or-later",
-      "locked_url": "https://github.com/flox/nixpkgs?rev=e713fda5ec9fad59317d86214b1ee646a11896ea",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=a349d4b3ce421fa2a68b233bf13609665ebf0884",
       "name": "gnumake-4.4.1",
       "pname": "gnumake",
-      "rev": "e713fda5ec9fad59317d86214b1ee646a11896ea",
-      "rev_count": 1132319,
-      "rev_date": "2026-11-29T00:24:59Z",
-      "scrape_date": "2026-11-30T06:21:12.233109Z",
+      "rev": "a349d4b3ce421fa2a68b233bf13609665ebf0884",
+      "rev_count": 1139489,
+      "rev_date": "2026-12-09T18:26:48Z",
+      "scrape_date": "2026-12-12T06:18:08.686869Z",
       "stabilities": [
         "unstable"
       ],
@@ -192,13 +192,13 @@
       "description": "Tool to control the generation of non-source files from sources",
       "install_id": "gnumake",
       "license": "GPL-3.0-or-later",
-      "locked_url": "https://github.com/flox/nixpkgs?rev=e713fda5ec9fad59317d86214b1ee646a11896ea",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=a349d4b3ce421fa2a68b233bf13609665ebf0884",
       "name": "gnumake-4.4.1",
       "pname": "gnumake",
-      "rev": "e713fda5ec9fad59317d86214b1ee646a11896ea",
-      "rev_count": 1132319,
-      "rev_date": "2026-11-29T00:24:59Z",
-      "scrape_date": "2026-11-30T06:54:37.684131Z",
+      "rev": "a349d4b3ce421fa2a68b233bf13609665ebf0884",
+      "rev_count": 1139489,
+      "rev_date": "2026-12-09T18:26:48Z",
+      "scrape_date": "2026-12-12T06:48:24.057588Z",
       "stabilities": [
         "unstable"
       ],
@@ -226,13 +226,13 @@
       "description": "Lightweight and flexible command-line JSON processor",
       "install_id": "jq",
       "license": "MIT",
-      "locked_url": "https://github.com/flox/nixpkgs?rev=e713fda5ec9fad59317d86214b1ee646a11896ea",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=a349d4b3ce421fa2a68b233bf13609665ebf0884",
       "name": "jq-1.8.2",
       "pname": "jq",
-      "rev": "e713fda5ec9fad59317d86214b1ee646a11896ea",
-      "rev_count": 1132319,
-      "rev_date": "2026-11-29T00:24:59Z",
-      "scrape_date": "2026-11-30T05:52:02.321259Z",
+      "rev": "a349d4b3ce421fa2a68b233bf13609665ebf0884",
+      "rev_count": 1139489,
+      "rev_date": "2026-12-09T18:26:48Z",
+      "scrape_date": "2026-12-12T05:50:39.375129Z",
       "stabilities": [
         "unstable"
       ],
@@ -240,6 +240,10 @@
       "version": "1.8.2",
       "outputs_to_install": [
         "bin",
+        "bin",
+        "bin",
+        "man",
+        "man",
         "man"
       ],
       "outputs": {
@@ -260,13 +264,13 @@
       "description": "Lightweight and flexible command-line JSON processor",
       "install_id": "jq",
       "license": "MIT",
-      "locked_url": "https://github.com/flox/nixpkgs?rev=e713fda5ec9fad59317d86214b1ee646a11896ea",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=a349d4b3ce421fa2a68b233bf13609665ebf0884",
       "name": "jq-1.8.2",
       "pname": "jq",
-      "rev": "e713fda5ec9fad59317d86214b1ee646a11896ea",
-      "rev_count": 1132319,
-      "rev_date": "2026-11-29T00:24:59Z",
-      "scrape_date": "2026-11-30T06:21:12.314867Z",
+      "rev": "a349d4b3ce421fa2a68b233bf13609665ebf0884",
+      "rev_count": 1139489,
+      "rev_date": "2026-12-09T18:26:48Z",
+      "scrape_date": "2026-12-12T06:18:08.770481Z",
       "stabilities": [
         "unstable"
       ],
@@ -274,6 +278,9 @@
       "version": "1.8.2",
       "outputs_to_install": [
         "bin",
+        "bin",
+        "bin",
+        "man",
         "man"
       ],
       "outputs": {
@@ -294,13 +301,13 @@
       "description": "Lightweight and flexible command-line JSON processor",
       "install_id": "jq",
       "license": "MIT",
-      "locked_url": "https://github.com/flox/nixpkgs?rev=e713fda5ec9fad59317d86214b1ee646a11896ea",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=a349d4b3ce421fa2a68b233bf13609665ebf0884",
       "name": "jq-1.8.2",
       "pname": "jq",
-      "rev": "e713fda5ec9fad59317d86214b1ee646a11896ea",
-      "rev_count": 1132319,
-      "rev_date": "2026-11-29T00:24:59Z",
-      "scrape_date": "2026-11-30T06:54:37.848193Z",
+      "rev": "a349d4b3ce421fa2a68b233bf13609665ebf0884",
+      "rev_count": 1139489,
+      "rev_date": "2026-12-09T18:26:48Z",
+      "scrape_date": "2026-12-12T06:48:24.139137Z",
       "stabilities": [
         "unstable"
       ],
@@ -309,6 +316,8 @@
       "outputs_to_install": [
         "bin",
         "bin",
+        "bin",
+        "man",
         "man"
       ],
       "outputs": {
@@ -329,19 +338,20 @@
       "description": "Event-driven I/O framework for the V8 JavaScript engine",
       "install_id": "nodejs",
       "license": "MIT",
-      "locked_url": "https://github.com/flox/nixpkgs?rev=e713fda5ec9fad59317d86214b1ee646a11896ea",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=a349d4b3ce421fa2a68b233bf13609665ebf0884",
       "name": "nodejs-24.22.3",
       "pname": "nodejs_24",
-      "rev": "e713fda5ec9fad59317d86214b1ee646a11896ea",
-      "rev_count": 1132319,
-      "rev_date": "2026-11-29T00:24:59Z",
-      "scrape_date": "2026-11-30T05:52:02.360717Z",
+      "rev": "a349d4b3ce421fa2a68b233bf13609665ebf0884",
+      "rev_count": 1139489,
+      "rev_date": "2026-12-09T18:26:48Z",
+      "scrape_date": "2026-12-12T05:50:39.409113Z",
       "stabilities": [
         "unstable"
       ],
       "unfree": false,
       "version": "24.22.3",
       "outputs_to_install": [
+        "out",
         "out"
       ],
       "outputs": {
@@ -358,19 +368,20 @@
       "description": "Event-driven I/O framework for the V8 JavaScript engine",
       "install_id": "nodejs",
       "license": "MIT",
-      "locked_url": "https://github.com/flox/nixpkgs?rev=e713fda5ec9fad59317d86214b1ee646a11896ea",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=a349d4b3ce421fa2a68b233bf13609665ebf0884",
       "name": "nodejs-24.22.3",
       "pname": "nodejs_24",
-      "rev": "e713fda5ec9fad59317d86214b1ee646a11896ea",
-      "rev_count": 1132319,
-      "rev_date": "2026-11-29T00:24:59Z",
-      "scrape_date": "2026-11-30T06:21:12.359901Z",
+      "rev": "a349d4b3ce421fa2a68b233bf13609665ebf0884",
+      "rev_count": 1139489,
+      "rev_date": "2026-12-09T18:26:48Z",
+      "scrape_date": "2026-12-12T06:18:08.826310Z",
       "stabilities": [
         "unstable"
       ],
       "unfree": false,
       "version": "24.22.3",
       "outputs_to_install": [
+        "out",
         "out"
       ],
       "outputs": {
@@ -387,19 +398,20 @@
       "description": "Event-driven I/O framework for the V8 JavaScript engine",
       "install_id": "nodejs",
       "license": "MIT",
-      "locked_url": "https://github.com/flox/nixpkgs?rev=e713fda5ec9fad59317d86214b1ee646a11896ea",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=a349d4b3ce421fa2a68b233bf13609665ebf0884",
       "name": "nodejs-24.22.3",
       "pname": "nodejs_24",
-      "rev": "e713fda5ec9fad59317d86214b1ee646a11896ea",
-      "rev_count": 1132319,
-      "rev_date": "2026-11-29T00:24:59Z",
-      "scrape_date": "2026-11-30T06:54:37.889695Z",
+      "rev": "a349d4b3ce421fa2a68b233bf13609665ebf0884",
+      "rev_count": 1139489,
+      "rev_date": "2026-12-09T18:26:48Z",
+      "scrape_date": "2026-12-12T06:48:24.179241Z",
       "stabilities": [
         "unstable"
       ],
       "unfree": false,
       "version": "24.22.3",
       "outputs_to_install": [
+        "out",
         "out"
       ],
       "outputs": {
